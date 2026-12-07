@@ -18,9 +18,22 @@ Preview publicado no Freebuff Sites: https://izabelle-benicio-estetica-yckfxs-pr
 apontam para `scripts/worker.js` (serve `dist/` com fallback 404) e para `dist/`, por isso o botão
 Publish funciona sem configuração extra. `dist/` não inclui `site/assets/src`.
 
-Para publicar em Cloudflare Pages ou Netlify sem o Freebuff, envie a pasta `dist/` (arrastar e soltar
-funciona). Configure o domínio, aponte o canonical em `site/index.html`, `site/sitemap.xml` e
-`site/robots.txt` e cadastre o mesmo nome, endereço e telefone no Google Meu Negócio.
+## Publicar no Cloudflare Pages
+
+O site é estático: `site/` é o site pronto. Duas formas, sem instalar nada.
+
+1. Baixe o ZIP do repositório (Code > Download ZIP) e descompacte.
+2. Cloudflare → Workers & Pages → Create → Pages → Upload assets.
+3. Arraste a pasta `site/` (ela já tem `index.html` na raiz) e publique.
+
+Pelo Git, aponte o repositório no Pages com build command `bun run build` e output `dist`. Os links
+são absolutos (`/assets/...`), as URLs limpas (`/limpeza-de-pele`) funcionam no Pages e a página
+`404.html` é usada automaticamente.
+
+Depois do deploy, troque o domínio provisório `https://izabellebenicio.com.br` pelo domínio real em
+`site/index.html`, `site/limpeza-de-pele.html`, `site/estetica-facial.html`, `site/privacidade.html`,
+`site/sitemap.xml` e `site/robots.txt`, e cadastre o mesmo nome, endereço e telefone no Google Meu
+Negócio.
 
 ## Estrutura
 
