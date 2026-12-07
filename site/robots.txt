@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://izabellebenicio.com.br/sitemap.xml

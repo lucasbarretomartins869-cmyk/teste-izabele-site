@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "izabelle-benicio",
+  "main": "scripts/worker.js",
+  "compatibility_date": "2026-09-29",
+  "build": { "command": "bun run build" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,19 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.DS_Store
+*.log
+
+# fotos recebidas sem autorização de uso (repositório é público)
+site/assets/src/real-atendimento.webp
+site/assets/src/real-antes-depois.webp
+
+# interno: capturas de QA, pendências e material recebido que não vai ao ar
+_interno/
+_legacy/
+.cloud-attachments/
+.freebuff/
+freebuff-sites-build/
